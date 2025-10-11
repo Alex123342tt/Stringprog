@@ -103,6 +103,12 @@ int main()
     s1.input();
     cout << "s1 òåïåğ: ";
     s1.output();
+    cout << "\ns6 (ïåğåì³ùåíî ç s1): ";
+    String s6(move(s1));
+    cout << "s6 òåïåğ: ";
+    s6.output();
+    cout << "s1 òåïåğ: ";
+    s1.output();
 
     cout << "\nÊ³ëüê³ñòü ñòâîğåíèõ îá’ºêò³â: " << String::getCount() << endl;
 }
